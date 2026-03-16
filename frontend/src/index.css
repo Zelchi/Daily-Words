@@ -1,0 +1,59 @@
+:root {
+    --background: #fff8e1;
+    --foreground: #f4f1e5;
+    --primary: #D6BC9A;
+    --text: #333333;
+}
+
+[data-theme="dark"] {
+    --background: #1C2126;
+    --foreground: #34363C;
+    --primary: #6E32B3;
+    --text: #f4f1e5;
+}
+
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    user-select: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-touch-callout: none;
+    -webkit-appearance: none;
+    appearance: none;
+}
+
+html,
+body {
+    height: 100dvh;
+    width: 100dvw;
+}
+
+#root {
+    height: 100dvh;
+    width: 100dvw;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    background-color: #1c1c1c;
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 3px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--primary);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--primary);
+    filter: brightness(1.5);
+}
